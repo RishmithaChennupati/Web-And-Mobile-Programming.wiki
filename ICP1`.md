@@ -23,5 +23,9 @@ Created a new Project and Create a new  .html file for this project.
 
 ![](https://github.com/RishmithaChennupati/Demo/blob/main/doc/5th%20page.png)
 
+Run the Current .html file and see the result.
+
+![](https://github.com/RishmithaChennupati/Demo/blob/main/doc/6th%20page.png)
+
 
 
