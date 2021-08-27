@@ -13,5 +13,9 @@ After it is successful then we can add a file to the project.
 
 ![](https://github.com/RishmithaChennupati/Demo/blob/main/doc/3rd%20page.png)
 
+File added in Github desktop and commit the file to the project and push the file to the cloud.
+
+![](https://github.com/RishmithaChennupati/Demo/blob/main/doc/4th%20Page.png)
+
 
 
