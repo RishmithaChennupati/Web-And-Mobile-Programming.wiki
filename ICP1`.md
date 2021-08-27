@@ -16,6 +16,12 @@ After it is successful then we can add a file to the project.
 File added in Github desktop and commit the file to the project and push the file to the cloud.
 
 ![](https://github.com/RishmithaChennupati/Demo/blob/main/doc/4th%20Page.png)
+ 
+Creating an account using UMKC Id in Web Strom IDE and installed Web Strom IDE Desktop and logged in to the Web Storm IDE.
+
+created a new Project and Create a new  .html file to this project.
+
+![](https://github.com/RishmithaChennupati/Demo/blob/main/doc/5th%20page.png)
 
 
 
