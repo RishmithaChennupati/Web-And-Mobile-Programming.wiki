@@ -25,7 +25,7 @@ Created a new Project and I Created a new  .html file for this project.
 
 Run the Current .html file and see the result.
 
-![](https://github.com/RishmithaChennupati/Demo/blob/main/doc/6th%20page.png)
+https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-1/6th%20page.png
 
 
 
