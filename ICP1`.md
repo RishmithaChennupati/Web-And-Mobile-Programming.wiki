@@ -8,8 +8,8 @@ Repository Created
 
 ![](https://github.com/RishmithaChennupati/Demo/blob/main/doc/2nd%20page.png)
 
-Installed Github desktop and signing in with the created account and using clone the project option.
-After it is successful then we can add a file to the project.
+Installed Github desktop and sign in with the created account and I used it to clone the project option.
+After it is successful then I added a file to the project.
 
 ![](https://github.com/RishmithaChennupati/Demo/blob/main/doc/3rd%20page.png)
 
