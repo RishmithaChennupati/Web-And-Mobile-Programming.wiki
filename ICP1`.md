@@ -15,7 +15,7 @@ After it is successful then I added a file to the project.
 
 File added in Github desktop and commit the file to the project and push the file to the cloud.
 
-![](https://github.com/RishmithaChennupati/Demo/blob/main/doc/4th%20Page.png)
+![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-1/4th%20Page.png)
  
 Creating an account using UMKC Id in Web Strom IDE and installed Web Strom IDE Desktop and logged in to the Web Storm IDE.
 
