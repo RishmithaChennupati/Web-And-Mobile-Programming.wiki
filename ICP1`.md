@@ -11,7 +11,7 @@ Repository Created
 Installed Github desktop and sign in with the created account and I used it to clone the project option.
 After it is successful then I added a file to the project.
 
-![](https://github.com/RishmithaChennupati/Demo/blob/main/doc/3rd%20page.png)
+![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-1/3rd%20page.png)
 
 File added in Github desktop and commit the file to the project and push the file to the cloud.
 
