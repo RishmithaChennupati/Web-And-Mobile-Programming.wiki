@@ -19,7 +19,7 @@ File added in Github desktop and commit the file to the project and push the fil
  
 Creating an account using UMKC Id in Web Strom IDE and installed Web Strom IDE Desktop and logged in to the Web Storm IDE.
 
-Created a new Project and Create a new  .html file for this project.
+Created a new Project and I Created a new  .html file for this project.
 
 ![](https://github.com/RishmithaChennupati/Demo/blob/main/doc/5th%20page.png)
 
