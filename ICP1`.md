@@ -2,7 +2,7 @@ Web Programming Assignment 1
 
 Created an account in github.com
 
-![](https://github.com/RishmithaChennupati/Demo/blob/main/doc/1st%20Page.png)
+![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-1/1st%20Page.png)
 
 Repository Created
 
