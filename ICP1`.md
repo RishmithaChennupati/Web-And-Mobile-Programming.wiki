@@ -27,7 +27,7 @@ Run the Current .html file and see the result.
 
 ![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-1/6th%20page.png)
 
-Fork created using the link display in the assignment page.
+Fork created using the link display on the assignment page.
 
 ![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-1/7th%20page.png)
 
