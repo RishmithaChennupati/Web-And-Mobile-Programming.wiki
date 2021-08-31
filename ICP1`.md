@@ -27,5 +27,14 @@ Run the Current .html file and see the result.
 
 ![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-1/6th%20page.png)
 
+Fork created using the link display in the assignment page.
 
+![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-1/7th%20page.png)
 
+created the branch and pull request
+
+![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-1/8th%20page.png)
+
+Test an issue
+
+![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-1/9th%20page.png)
