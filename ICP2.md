@@ -1,0 +1,32 @@
+Web programming assignment 2
+
+HTML Task:
+1) Create an HTML document named "index.html" 
+![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-2/HTML/1.png)
+2. The page should contain
+Paragraphs
+Headings
+unordered list
+ordered list
+at least two div & span elements
+at least four block and inline elements
+images at appropriate locations in the HTML file and should be clickable,i.e.,when you click the image, it should redirect you to the location of the image in a new tab
+any relevant video/YouTube video. The video should have controls like play, pause, etc.
+![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-2/HTML/1.png)
+![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-2/HTML/2.png)
+![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-2/HTML/3.png)
+![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-2/HTML/4.png)
+![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-2/HTML/5.png)
+![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-2/HTML/6.png)
+
+
+
+The HTML frontend is followed by the coding section, in which I used the theme "Music store for bts lovers" and used the above-mentioned procedures, such as paragraphs, headings, sorted and unordered lists, div and span, clickable photos, and a relevant YouTube video (Controlled Autoplay within the webpage) and the output is
+
+![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-2/HTML/7.png)
+![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-2/HTML/8.png)
+![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-2/HTML/9.png)
+![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-2/HTML/10.png)
+
+
+
