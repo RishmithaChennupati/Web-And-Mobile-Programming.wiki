@@ -1,9 +1,9 @@
 Web programming assignment 2
 
 HTML Task:
-1) Create an HTML document named "index.html" 
+1) Create an HTML document named "index.html" file.
 ![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-2/HTML/1.png)
-2. The page should contain
+2) The page should contain
 Paragraphs
 Headings
 unordered list
@@ -28,5 +28,10 @@ The HTML frontend is followed by the coding section, in which I used the theme "
 ![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-2/HTML/9.png)
 ![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-2/HTML/10.png)
 
+CSS Task
+1) Download the Source Code and run the starter code given in the'Inclass'folder with WebStorm
+
+I have downloaded the given Source code and ran it and obtained the following results.
+![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-2/GoogleTask/11.png)
 
 
