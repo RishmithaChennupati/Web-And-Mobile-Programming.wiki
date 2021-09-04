@@ -56,6 +56,22 @@ The style for CSS Task
 Added the notifications icon and user image in the corner of the page, and the recently opened tabs below the Google search bars, as shown in Image-I. the below image is the output for Google task.
 ![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-2/GoogleTask/25.png)
 
+3) As shown in Image II, create a 'cube-shaped color grid' using HTML, elements and CSS elements
+   
+Each color grid should be 70 × 70
+
+The cube should be center-aligned
+
+No mandatory of colors (you can choose colors you like)
+
+![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-2/Grid/26.png)
+![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-2/Grid/27.png)
+![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-2/Grid/28.png)
+
+The HTML output for the 'cube-shaped color grid' is shown below, which was created with the help of the div and span elements. I've used CSS components to make the Color Grid 70 × 70 pixels in size and to center-align the cube, which has also been tinted to match my palette.
+
+![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-2/Grid/29.png)
+
 
 
 
