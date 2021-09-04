@@ -67,7 +67,7 @@ No mandatory of colors (you can choose colors you like)
 ![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-2/Grid/26.png)
 ![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-2/Grid/27.png)
 
-grid_style.css Task
+grid_style.css Task:
 ![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-2/Grid/28.png)
 
 The HTML output for the 'cube-shaped color grid' is shown below, which was created with the help of the div and span elements. I've used CSS components to make the Color Grid 70 × 70 pixels in size and to center-align the cube, which has also been tinted to match my palette.
