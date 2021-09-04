@@ -33,10 +33,17 @@ CSS Task
 
 I have downloaded the given Source code and ran it and obtained the following results.
 ![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-2/GoogleTask/11.png)
+
+
+The frontend design for the Google Homepage is shown below, which I adapted from the sample In-class folder. I also made all of the adjustments indicated in the question, such as the notification symbol, my image, and the recent changes.
+
 ![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-2/GoogleTask/12.png)
 ![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-2/GoogleTask/13.png)
 ![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-2/GoogleTask/14.png)
 ![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-2/GoogleTask/15.png)
+
+The style for CSS Task
+
 ![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-2/GoogleTask/16.png)
 ![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-2/GoogleTask/17.png)
 ![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-2/GoogleTask/18.png)
@@ -46,6 +53,9 @@ I have downloaded the given Source code and ran it and obtained the following re
 ![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-2/GoogleTask/22.png)
 ![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-2/GoogleTask/23.png)
 ![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-2/GoogleTask/24.png)
+Added the notifications icon and user image in the corner of the page, and the recently opened tabs below the Google search bars, as shown in Image-I. the below image is the output for Google task.
+![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-2/GoogleTask/25.png)
+
 
 
 
