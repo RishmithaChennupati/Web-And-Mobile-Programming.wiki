@@ -28,5 +28,6 @@ In this Javascript Code, I created ROCK, PAPER, and SCISSOR buttons, assigned th
 Output:
 The game of ROCK, PAPER, SCISSORS, in which we click on a picture of any of the three and the computer chooses at random, displaying the RESULTS.
 ![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-3/Documentation/Rock%20Paper%20Scissors/9.PNG)
+
 ![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-3/Documentation/Rock%20Paper%20Scissors/10.PNG)
 
