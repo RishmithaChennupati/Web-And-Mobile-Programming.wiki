@@ -14,3 +14,10 @@ HTML is utilized as the basic front-end layout, CSS is used as the styling agent
 3)CSS code is shown below:
 ![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-4/Documentation/Hover/3.PNG)
 ![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-4/Documentation/Hover/4.PNG)
+
+OUTPUT:
+The frontend interface for the first question is shown below. We're asked to construct a hover image and show it in a separate area so that when we hover the mouse over the drawing, it appears in the designated area with a text representation of the image.
+![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-4/Documentation/Hover/5.png)
+![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-4/Documentation/Hover/6.png)
+![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-4/Documentation/Hover/7.png)
+![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-4/Documentation/Hover/8.png)
