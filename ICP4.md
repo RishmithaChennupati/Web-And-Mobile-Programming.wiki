@@ -2,7 +2,9 @@ Web Programming Assignment 4
 
 1. Hover Image:
 Look at Image I and Image II for reference. When the user mouse hovers on the image, it should change the empty frame's background with relevant images and text. For example, when the mouse hovered on Image I's first image, it should change the empty frame's contents (both background-image and text), as shown in image II.
+
 Code Reference: https://codepen.io/saisrinarne/pen/RwbZdyy
+
 Note: We have provided the necessary(HTML and CSS) code. You need to write javascript code
 
 This task has a coding section that is broken into three sections. 1)HTML File 2)CSS File 3)JavaScript File
@@ -28,10 +30,15 @@ The frontend interface for the first question is shown below. We're asked to con
 2.GitHub User Finder:
 Create an app that makes the calltotheGitHubAPI (https://api.github.com/) and displays the following user's account details when any user searched by 
 username
+
 •Name of the user
+
 •The ID of the user
+
 •Profilepicture
+
 •Link to the user's account
+
 Note: There is no limit on details and creativity. You can add as many details as you can and create an attractive and interactive web page.
 1) HTML Code is shown below:
 ![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-4/Documentation/GitHub%20User%20Finder/11.PNG)
