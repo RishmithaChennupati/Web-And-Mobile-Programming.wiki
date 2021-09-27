@@ -13,7 +13,7 @@ Below screenshots represent the Template view and logic written in Type-script t
 ![](https://github.com/UMKC-APL-WebMobileProgramming/ICP5-RishmithaChennupati/blob/main/Documen/3.PNG)
 
 UI for To-Do-App
-![](https://github.com/UMKC-APL-WebMobileProgramming/ICP5-RishmithaChennupati/blob/main/Documen/output1.PNG)
+![](https://github.com/UMKC-APL-WebMobileProgramming/ICP5-RishmithaChennupati/blob/main/Documen/To-Do%20Output.PNG)
 Added new task in To-Do-App
 ![](https://github.com/UMKC-APL-WebMobileProgramming/ICP5-RishmithaChennupati/blob/main/Documen/addedTask.PNG)
 Mark Task as completed
