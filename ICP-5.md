@@ -13,12 +13,15 @@ Below screenshots represent the Template view and logic written in Type-script t
 ![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-5/Documen/3.PNG)
 
 UI for To-Do-App
+
 ![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-5/Documen/To-Do%20Output.PNG)
 
 Added new task in To-Do-App
+
 ![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-5/Documen/addedTask.PNG)
 
 Mark Task as completed
+
 ![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-5/Documen/taskDone.PNG)
 
 2. Countdown Timer: Develop a basic countdown timer application using Angular (not AngularJS)elements discussed and used in Use Case. The Countdown Timer's objective is to provide a continuously decrementing display of the months, days, hours, minutes, and seconds to a user-entered event.
@@ -30,12 +33,16 @@ Below is the screenshot for the timer component code. Used update method to upda
 ![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-5/Documen/timer3.PNG)
 
 UI for Timer child component
+
 ![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-5/Documen/timerOutput1.PNG)
 
 UI for calendar inside Timer component
-![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-5/Documen/calender.png
+
+![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-5/Documen/calender.png)
+
 
 Here is the UI for the whole page with the Timer component inside To-Do-component
+
 ![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-5/Documen/output1.PNG)
 
 
