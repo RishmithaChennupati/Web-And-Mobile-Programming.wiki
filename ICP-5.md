@@ -7,6 +7,7 @@ There is no limit on details and creativity, and you can add as many details as 
  I have created a To-do-component to add new tasks and to delete/mark as complete for existing tasks. Created table to display existing tasks and display their status whether it is completed.
 
 Below screenshots represent the Template view and logic written in Type-script to add delete mark as complete for new and existing tasks.
+![](https://github.com/RishmithaChennupati/Web-And-Mobile-Programming/blob/main/ICP-5/Documen/1.PNG)
 
 ![](https://github.com/UMKC-APL-WebMobileProgramming/ICP5-RishmithaChennupati/blob/main/Documen/1.PNG)
 ![](https://github.com/UMKC-APL-WebMobileProgramming/ICP5-RishmithaChennupati/blob/main/Documen/2.PNG)
